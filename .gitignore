@@ -1,0 +1,4 @@
+*.class
+lib/*.jar
+library.db
+.vscode/
